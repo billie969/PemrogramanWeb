@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, My Love 🌸</title>
+  <meta name="description" content="Sebuah perayaan ulang tahun yang penuh cinta dan kenangan indah" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Quicksand:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Floating Particles -->
+  <div id="particles-container"></div>
+
+  <!-- PAGE INDICATOR -->
+  <nav class="page-nav" id="pageNav">
+    <button class="nav-dot active" data-page="0" title="Home"></button>
+    <button class="nav-dot" data-page="1" title="Surat"></button>
+    <button class="nav-dot" data-page="2" title="Kenangan"></button>
+    <button class="nav-dot" data-page="3" title="Alasan"></button>
+    <button class="nav-dot" data-page="4" title="Kue"></button>
+  </nav>
+
+  <!-- ARROW NAVIGATION -->
+  <button class="arrow-btn arrow-prev hidden" id="arrowPrev">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+  </button>
+  <button class="arrow-btn arrow-next" id="arrowNext">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+  </button>
+
+  <!-- PAGE COUNTER -->
+  <div class="page-counter" id="pageCounter">1 / 5</div>
+
+  <!-- SLIDES WRAPPER -->
+  <div class="slides-wrapper" id="slidesWrapper">
+
+    <!-- PAGE 1: HERO -->
+    <div class="slide slide-hero" id="slide-0">
+      <div class="hero-bg"></div>
+      <div class="floating-hearts" id="floatingHearts"></div>
+      <div class="slide-content hero-content">
+        <p class="hero-subtitle">Untuk seseorang yang selalu buat hari hari aku jadi banyak warna</p>
+        <h1 class="hero-title">Happy Birthday,<br /><span class="name-highlight">My Love</span> 🌸</h1>
+        <p class="hero-date">01 Mei 2026</p>
+        <button class="hero-btn" id="startJourney">
+          <span>Klik Akuuu</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+      <div class="slide-label">🌸 Home</div>
+    </div>
+
+    <!-- PAGE 2: LETTER -->
+    <div class="slide slide-letter" id="slide-1">
+      <div class="letter-bg"></div>
+      <div class="slide-content">
+        <div class="letter-envelope" id="envelope">
+          <div class="envelope-visual">
+            <div class="envelope-flap"></div>
+            <div class="envelope-body">
+              <div class="envelope-heart">💌</div>
+            </div>
+          </div>
+          <p class="envelope-hint">Ada surat buat kamuu</p>
+          <button class="open-btn" id="openEnvelope">Buka Suratnya ✉️</button>
+        </div>
+
+        <div class="letter-card hidden" id="letterCard">
+          <div class="letter-paper">
+            <div class="letter-stamp">🌸</div>
+            <p class="letter-greeting">Hei, kamu yang cantiknya nggak ada habisnya,</p>
+            <div class="letter-body">
+             <p>Hari ini entah kenapa rasanya lebih spesial dari biasanya dan itu karena kamu lagi ulang tahun. Ya, kamu. Yang kalau senyum, bisa bikin hari yang paling berat jadi terasa jauh lebih ringan.</p>
+<p>Kalau dipikir-pikir, banyak banget momen di mana kamu tanpa sadar bikin hariku jadi lebih baik, dari pesan singkat yang kamu kirim, dari tawa kamu yang susah banget ditahan,sampai sudut pandang kamu yang selalu berhasil bikin aku berhenti sebentar, dan diam-diam berharap bisa terus ada di moment itu.</p>
+              <p class="letter-closing">Selamat ulang tahun, sayang. Semoga semua yang kamu inginkan tercapai yaa di tahun ini. 🌸</p>
+            </div>
+            <div class="letter-sign">
+              <p>With love,</p>
+              <p class="sign-name">Billie Abyan Afif</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="slide-label">💌 Surat</div>
+    </div>
+
+    <!-- PAGE 3: MEMORIES SCRAPBOOK -->
+    <div class="slide slide-memories" id="slide-2">
+      <div class="scrapbook-bg"></div>
+
+      <!-- Scattered text decorations -->
+      <div class="scrap-title-top">HApPy<br/><span>BIRThDay</span></div>
+      <div class="scrap-text-love">MY <em>L<span class="scrap-heart">0</span>ve</em></div>
+
+      <!-- FILM STRIP (left) -->
+      <div class="film-strip" data-message="Senyummu itu... susah banget dilupain. Tiap kali ingat, rasanya kayak kena sinar matahari langsung.">
+        <div class="film-brand">KODAK 400</div>
+        <div class="film-frame">
+          <div class="film-holes left"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          <div class="film-photos">
+            <div class="film-photo"><img src="photo10.jpeg" alt="moment 1"/></div>
+            <div class="film-photo"><img src="photo3.jpeg" alt="moment 2"/></div>
+          </div>
+          <div class="film-holes right"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        </div>
+        <div class="film-code">FF1 2010TX</div>
+      </div>
+
+      <!-- Center large photo -->
+      <div class="scrap-center-photo" data-message="Setiap foto ini menyimpan satu momen yang aku nggak mau lupa. Kamu selalu jadi bagian dari momen terbaik.">
+        <img src="photo3.jpeg" alt="center moment"/>
+        <div class="scrap-center-label">MY FAVORITE ♥</div>
+      </div>
+
+      <!-- Polaroid A — upper left -->
+      <div class="polaroid pol-a" data-message="Aku suka banget sama versi kamu yang santai, nggak dibuat-buat. Itu kamu paling aku suka.">
+        <div class="pol-tape"></div>
+        <div class="pol-img"><img src="photo4.jpeg" alt="us"/></div>
+        <div class="pol-caption">bestdayever 🌻</div>
+      </div>
+
+      <!-- Polaroid B — left middle -->
+      <div class="polaroid pol-b" data-message="Lihat foto ini bikin aku selalu senyum sendiri. Kamu tuh efeknya gitu ke aku.">
+        <div class="pol-tape pol-tape-right"></div>
+        <div class="pol-img"><img src="photo5.jpeg" alt="golden"/></div>
+        <div class="pol-caption">golden hour ✨</div>
+      </div>
+
+      <!-- Polaroid C — center lower -->
+      <div class="polaroid pol-c" data-message="Kamu itu jenis orang yang bikin orang di sekitar kamu ikutan bersinar. Dan itu bukan lebay.">
+        <div class="pol-tape pol-tape-center"></div>
+        <div class="pol-img"><img src="photo9.jpeg" alt="bloom"/></div>
+        <div class="pol-caption">she blooms 🌸</div>
+      </div>
+
+      <!-- Polaroid D — bottom left -->
+      <div class="polaroid pol-d" data-message="Foto ini simpel, tapi aku inget momen itu. Aku ingat semuanya sebenernya.">
+        <div class="pol-tape pol-tape-tilt"></div>
+        <div class="pol-img"><img src="photo7.jpeg" alt="happy"/></div>
+        <div class="pol-caption">happy girl 💛</div>
+      </div>
+
+      <!-- Polaroid E — upper right (NEW) -->
+      <div class="polaroid pol-e" data-message="Tiap lihat foto ini rasanya ingin balik ke momen itu lagi. Seriously.">
+        <div class="pol-tape"></div>
+        <div class="pol-img"><img src="photo8.jpeg" alt="memory"/></div>
+        <div class="pol-caption">sweet memory 🌸</div>
+      </div>
+
+      <!-- Polaroid F — right middle (NEW) -->
+      <div class="polaroid pol-f" data-message="Kamu nggak pernah tahu seberapa besar dampak kehadiranmu. Tapi aku tahu.">
+        <div class="pol-tape pol-tape-right"></div>
+        <div class="pol-img"><img src="photo6.jpeg" alt="us"/></div>
+        <div class="pol-caption">just us 🤍</div>
+      </div>
+
+      <!-- Polaroid G — center upper (NEW) -->
+      <div class="polaroid pol-g" data-message="Ada momen-momen yang aku simpan diam-diam, dan ini salah satunya.">
+        <div class="pol-tape pol-tape-center"></div>
+        <div class="pol-img"><img src="photo10.jpeg" alt="moment"/></div>
+        <div class="pol-caption">our moment 💫</div>
+      </div>
+
+      <!-- Sticker decorations -->
+      <div class="sticker st-star">⭐</div>
+      <div class="sticker st-heart">🩷</div>
+      <div class="sticker st-flower">🌼</div>
+      <div class="sticker st-sparkle">✨</div>
+      <div class="sticker st-bow">🎀</div>
+      <div class="sticker st-cam">📷</div>
+
+      <!-- Handwritten note -->
+      <div class="scrap-note">
+        <span>u make<br/>everything<br/>better 🌷</span>
+      </div>
+
+      <!-- CUTOUT photos (right col) -->
+      <div class="cutout-group">
+        <div class="cutout cutout-1" data-message="Berjalan bersamamu, ke mana saja, rasanya selalu jadi petualangan paling indah.">
+          <img src="photo1.jpeg" alt="sunset"/>
+        </div>
+        <div class="cutout cutout-2" data-message="Tawa kamu itu menular parah. Bahkan waktu aku lagi serius, satu tawa kamu langsung hancurkan semuanya.">
+          <img src="photo2.jpeg" alt="happy"/>
+        </div>
+      </div>
+
+      <!-- Bottom scattered photos -->
+      <div class="scatter-row">
+        <div class="scatter-photo sp-1" data-message="Kamu mekar seperti bunga — indah, natural, dan selalu bikin yang lihat ikutan bahagia.">
+          <img src="photo8.jpeg" alt="bloom"/>
+        </div>
+        <div class="scatter-photo sp-2" data-message="Seperti bunga-bunga ini, kamu harum, lembut, dan selalu bikin ruangan jadi lebih indah.">
+          <img src="photo4.jpeg" alt="flowers"/>
+        </div>
+        <div class="scatter-photo sp-3" data-message="Senyummu itu... susah banget dilupain. Tiap kali ingat, rasanya kayak kena sinar matahari langsung.">
+          <img src="photo7.jpeg" alt="golden"/>
+        </div>
+      </div>
+
+    </div>
+
+
+    <!-- PAGE 4: LOVE VOWS -->
+    <div class="slide slide-vows" id="slide-3">
+      <div class="vows-bg"></div>
+      <div class="vows-petals" id="vowsPetals"></div>
+      <div class="slide-content vows-content">
+
+       <div class="vow-deck">
+  <!-- Vow cards -->
+  <div class="vow-card active" data-idx="0">
+    <div class="vow-number">01</div>
+    <div class="vow-line"></div>
+    <p class="vow-verse">
+      Kalau hidup ini sebuah cerita,<br/>
+      kamu adalah bagian yang paling sering<br/>
+      aku ingat-ingat lagi<br/>
+      tanpa alasan yang jelas.
+    </p>
+    <div class="vow-sign">— untuk kamu, yang sering mampir di pikiran aku</div>
+  </div>
+
+  <div class="vow-card" data-idx="1">
+    <div class="vow-number">02</div>
+    <div class="vow-line"></div>
+    <p class="vow-verse">
+      Kamu tahu nggak,<br/>
+      aku suka banget liat kamu ketawa lepas,<br/>
+      kayak ngebuat aku lupa<br/>
+      sama semua yang lagi berat.
+    </p>
+    <div class="vow-sign">— dari yang diem-diem merhatiin</div>
+  </div>
+
+  <div class="vow-card" data-idx="2">
+    <div class="vow-number">03</div>
+    <div class="vow-line"></div>
+    <p class="vow-verse">
+      Aku kira nggak ada yang bisa<br/>
+      bikin hari Senin terasa oke<br/>
+      ternyata bisa,<br/>
+      kalau ada kamu.
+    </p>
+    <div class="vow-sign">— pengecualian yang nggak aku sesali</div>
+  </div>
+
+  <div class="vow-card" data-idx="3">
+    <div class="vow-number">04</div>
+    <div class="vow-line"></div>
+    <p class="vow-verse">
+      Di hari ulang tahunmu,<br/>
+      aku cuma mau bilang satu hal:<br/>
+      makasih udah ada di dunia ini<br/>
+      itu sudah lebih dari cukup.
+    </p>
+    <div class="vow-sign">— tulus, beneran</div>
+  </div>
+
+  <div class="vow-card" data-idx="4">
+    <div class="vow-number">05</div>
+    <div class="vow-line"></div>
+    <p class="vow-verse">
+      Semoga tahun ini bawa kamu<br/>
+      ke tempat yang kamu mau<br/>
+      dan kalau boleh,<br/>
+      semoga aku ada di sana juga.
+    </p>
+    <div class="vow-sign">— doanya serius bener ini</div>
+  </div>
+</div>
+
+        <div class="vow-nav">
+          <button class="rnav-btn" id="rPrev">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <div class="rdots" id="rDots"></div>
+          <button class="rnav-btn" id="rNext">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+        </div>
+
+      </div>
+      <div class="slide-label" style="color:rgba(255,255,255,0.3)">💌 Untukmu</div>
+    </div>
+
+    <!-- PAGE 5: CAKE -->
+    <div class="slide slide-cake" id="slide-4">
+      <div class="slide-content cake-content">
+        <div class="cake-header">
+          <p class="section-pre">saatnya buat wish</p>
+          <h2 class="section-title">Tiup Lilinnya! 🎂</h2>
+        </div>
+        <div class="cake" id="cakeElement">
+          <div class="cake-top">
+            <div class="frosting"></div>
+            <div class="candles-row">
+              <div class="candle"><div class="flame" id="f1"></div></div>
+              <div class="candle"><div class="flame" id="f2"></div></div>
+              <div class="candle"><div class="flame" id="f3"></div></div>
+              <div class="candle"><div class="flame" id="f4"></div></div>
+              <div class="candle"><div class="flame" id="f5"></div></div>
+            </div>
+          </div>
+          <div class="cake-mid"><span>🌸 Happy Birthday Sisi 🌸</span></div>
+          <div class="cake-bot"></div>
+          <div class="cake-plate"></div>
+        </div>
+        <div class="blow-wrap" id="blowWrap">
+          <p class="blow-hint">Buat wish dulu lalu tiup lilinnya!</p>
+          <div class="blow-btns">
+            <button class="blow-btn" id="blowBtn">Tiup Lilin 🕯️</button>
+            <button class="mic-btn" id="micBtn">🎤 Pakai Mic</button>
+          </div>
+        </div>
+        <div class="wish-prompt hidden" id="wishPrompt">
+          <div class="wish-sparkle">✨</div>
+          <p class="wish-text">Lilinnya sudah mati…</p>
+          <p class="wish-sub">Semua impianmu pasti jadi kenyataan. Selamat ulang tahun Sayaanggg! 🌙</p>
+          <button class="relight-btn" id="relightBtn">Nyalakan Lagi 🔥</button>
+        </div>
+      </div>
+      <div class="slide-label">🎂 Kue</div>
+    </div>
+
+  </div><!-- /slides-wrapper -->
+
+  <!-- Confetti Container -->
+  <div id="confettiCanvas"></div>
+
+  <!-- Popup overlay -->
+  <div class="popup-overlay hidden" id="popupOverlay">
+    <div class="popup-box" id="popupBox">
+      <div class="popup-emoji">💌</div>
+      <p class="popup-msg" id="popupMsg"></p>
+      <button class="popup-close" id="popupClose">Tutup ✕</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
